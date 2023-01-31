@@ -1,1 +1,1 @@
-# # # Coding Style Guide
+# Coding Style Guide
