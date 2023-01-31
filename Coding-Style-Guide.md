@@ -13,6 +13,7 @@ In a comment type the name of the person who created the script,the person who l
 //Created by: Marshall Krueger
 //Last edited by: Nate Howard 01/30/23
 //Purpose: This script manages the game character, which includes movement, interactions, and attacks.
+#include UnityEngine;
 ```
 ## Function Header
 
