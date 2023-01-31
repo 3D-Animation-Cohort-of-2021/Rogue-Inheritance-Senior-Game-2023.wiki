@@ -9,17 +9,17 @@
 In a comment type the name of the person who created the script,the person who last edited the script with the date, and a summary of the purpose of the script.
 
 **Example:**
-~~~
+```c#
 //Created by: Marshall Krueger
 //Last edited by: Nate Howard 01/30/23
 //Purpose: This script manages the game character, which includes movement, interactions, and attacks.
-~~~
+```
 ## Function Header
 
 Using intellisense comments(shown below) document the purpose of each function in a script.
 
 **Example:**
-~~~
+```c#
 /// <summary>
 /// Purpose: Check if character is weak to a specified element type
 /// </summary>
@@ -29,4 +29,4 @@ public bool CheckForWeakness(ElementType elementType)
 {
     <Code for check>
 }
-~~~
+```
