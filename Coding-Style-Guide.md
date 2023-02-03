@@ -1,5 +1,3 @@
-# Coding Style Guide
-
 >Style guides are often used in studios and businesses in order to enforce clean and readable code in their software.
 >This is beneficial to any software project because it helps other developers working with you more easily read your code and utilize it.
 >Additionally, if someone else is assigned to modify, or add to your code, they will be able to more quickly figure out how everything works.
