@@ -11,6 +11,6 @@ The goal of this wiki is to concisely help you understand the ways we are using 
 ## Game Design Document
 
 ### Concept Art
-[Character Concepts]()
-[Enemy Concepts]()
-[Level Concepts]()
+[Character Concepts]()  
+[Enemy Concepts]()  
+[Level Concepts]()  
