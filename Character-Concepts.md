@@ -1,3 +1,3 @@
-![Dwarf Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/tree/main/Character%20Concepts/dwarf.png)  
-![Dwarf Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/tree/main/Character%20Concepts/knight.png)
-![Dwarf Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/tree/main/Character%20Concepts/rogue.png)
+![Dwarf Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Character%20Concepts/dwarf.png)  
+![Dwarf Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Character%20Concepts/knight.png)
+![Dwarf Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Character%20Concepts/rogue.png)
