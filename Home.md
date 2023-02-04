@@ -11,5 +11,5 @@ The goal of this wiki is to concisely help you understand the ways we are using 
 
 ### Concept Art
 >[Character Concepts](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Senior-Game-2023/wiki/Character-Concepts)  
->[Enemy Concepts]()  
+>[Enemy Concepts](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Senior-Game-2023/wiki/Enemy-Concepts)  
 >[Level Concepts]()  
