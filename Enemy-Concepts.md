@@ -1,1 +1,7 @@
+![Reapers Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/reapers.png)
+![Reaper Monarch Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/Reaper_monarch.png)
 ![Eyeder Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/Eyeder.png)
+![Slugma Male Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/Slugma_male.png)
+![Golbing and Ched Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/Gobling_and_ched.png)
+![Dragons Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/dragons.png)
+![Orcs Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/orcs.png)
