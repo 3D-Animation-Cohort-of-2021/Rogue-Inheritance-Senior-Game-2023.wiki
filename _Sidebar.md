@@ -3,9 +3,11 @@
 * [Coding Style Guide][styleguide]
 <details>
   <summary>Concept Art</summary>
-    * [Character Concepts][characterconcepts]
+* [Character Concepts][characterconcepts]
+* [Enemy Concepts][enemyconcepts]
 </details>
 
 [home]: https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Senior-Game-2023/wiki
 [styleguide]: https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Senior-Game-2023/wiki/Coding-Style-Guide
 [characterconcepts]: https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Senior-Game-2023/wiki/Character-Concepts
+[enemyconcepts]: https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Senior-Game-2023/wiki/Enemy-Concepts
