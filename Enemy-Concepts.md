@@ -8,6 +8,6 @@
 ![Regular Reaper Breakdown](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/regular_reaper_details.png)
 ![Fast Reaper Breakdown](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/fast_reaper_details.png)
 ![Magic Reaper Breakdown](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/magic_reaper_details.png)
-![Reaper Monarch Breakdown](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/reaper_monarch_details.png.png)
+![Reaper Monarch Breakdown](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/reaper_monarch_details.png)
 ![Eyeder Breakdown](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/eyeder_details.png)
 ![Gobling Breakdown](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/gobling_details.png)
