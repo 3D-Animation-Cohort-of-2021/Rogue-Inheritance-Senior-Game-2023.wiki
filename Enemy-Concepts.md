@@ -6,6 +6,7 @@
 ![Dragons Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/dragons.png)
 ![Demons Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/demons.png)
 ![Orcs Concept](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/orcs.png)
+## Enemy Breakdowns
 ![Regular Reaper Breakdown](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/regular_reaper_details.png)
 ![Fast Reaper Breakdown](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/fast_reaper_details.png)
 ![Magic Reaper Breakdown](https://github.com/3D-Animation-Cohort-of-2021/Rogue-Inheritance-Concept-Art/blob/main/Enemy%20Concepts/magic_reaper_details.png)
