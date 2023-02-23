@@ -1,6 +1,11 @@
 # My menu
 * [Home][home]
-* [Coding Style Guide][styleguide]
+<details>
+  <summary>Getting Started</summary>
+
+   * [Coding Style Guide][styleguide]
+
+</details>
 <details>
   <summary>Concept Art</summary>
 
