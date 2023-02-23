@@ -4,8 +4,8 @@
 <details>
   <summary>Concept Art</summary>
 
-     - [Character Concepts][characterconcepts]  
-     - [Enemy Concepts][enemyconcepts]  
+    [Character Concepts][characterconcepts]  
+    [Enemy Concepts][enemyconcepts]  
 
 </details>
 
