@@ -1,4 +1,4 @@
-# My menu
+# Rogue Inheritance
 * [Home][home]
 <details>
   <summary>Getting Started</summary>
