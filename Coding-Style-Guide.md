@@ -48,17 +48,17 @@ string name;
 const int maxSize = 10;
 ```
 
-Additionally, you _may_ choose to identify class variables with a prefix of '_' to avoid confusion when reading through functions.
+Additionally, you will need to identify class variables with a prefix of '_' to avoid confusion when reading through functions.
 ```c#
 public class DamageOnEnter : MonoBehaviour
 {
 
-    public float _dmg;
+    public float _damage;
     public LayerMask _damageMask;
 
     private void OnTriggerEnter(Collider other)
     {
-        float newDmg = _dmg;
+        float newDmg = _damage;
 
         if (other.TryGetComponent<IDamageable>(out IDamageable otherObj))
         {
