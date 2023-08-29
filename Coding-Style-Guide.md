@@ -125,18 +125,21 @@ Appropriate use of whitespace increases readability of code, making it easier to
 
 **Example:**
 ```c#
-//Incorrect examples
+//**********Incorrect examples**************
 
 /* 1. */
+
 float newHealth =health-1; //the equation becomes harder to understand at a glance without spaces
 
 /* 2. */
+
 if (!primary.activatable) return; //while this code runs well, it can be easy to skip over when reading through and miss an important line of code
 base.PrimaryAbility();
 DamageOnEnter explosion = Instantiate(abilityPrefab, transform.position, Quaternion.identity).GetComponent<DamageOnEnter>();
 explosion._damage = damage;
 
 /* 3. */ //This whole chunk has little to no whitespace between any lines of code. This slows down the process of reading the code, especially for someone unfamiliar with it.
+
     /// <summary>
     /// Purpose: Calculates the effectiveness modifier
     /// </summary>
@@ -157,12 +160,14 @@ explosion._damage = damage;
         return modifier * dmgNum;
     }
 
-//Correct example
+//**********Correct examples**************
 
 /* 1. */
+
 float newHealth = health - 1; //spacing it out makes it more legible, reduces time spent looking at this line of code.
 
 /* 2. */ //Using brackets on every loop or if-statement increases readability. Adding space between lines of code also helps, only grouping related chunks of code
+
 if (!primary.activatable)
 { 
     return;
