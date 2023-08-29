@@ -70,7 +70,7 @@ public class DamageOnEnter : MonoBehaviour
                 }
                 else
                 {
-                    newDmg = _dmg * 0.1f;
+                    newDmg = _damage * 0.1f;
                 }
             }
 
