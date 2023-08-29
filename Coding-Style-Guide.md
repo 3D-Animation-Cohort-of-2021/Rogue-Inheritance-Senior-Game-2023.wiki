@@ -29,3 +29,53 @@ public bool CheckForWeakness(ElementType elementType)
     <Code for check>
 }
 ```
+## Variables and Magic Numbers
+
+All variables should be verbose so it is clear what their job is. Always specify is a variable is private or public (or protected). Always use camel case (variableName), not other cases (variable_name, VariableName, variable-name) with the exception of constant variables which should be uppercase snake case (CONSTANT_NAME).
+
+**Example:**
+```c#
+//Good variable examples
+public int tardigradeCount;
+public Elem squadType;
+private bool isSelected;
+const int MAXIMUM_SQUAD_SIZE = 10;
+
+//Bad variable examples
+int tardigrade_count;
+public Elem type;
+string name;
+const int maxSize = 10;
+```
+
+Additionally, you _may_ choose to identify class variables with a prefix of '_' to avoid confusion when reading through functions.
+```c#
+public class DamageOnEnter : MonoBehaviour
+{
+
+    public float _dmg;
+    public LayerMask _damageMask;
+
+    private void OnTriggerEnter(Collider other)
+    {
+        float newDmg = _dmg;
+
+        if (other.TryGetComponent<IDamageable>(out IDamageable otherObj))
+        {
+            if(other.TryGetComponent<TardigradeBase>(out TardigradeBase tard))
+            {
+                if (tard.GetElementType() == Elem.Fire)
+                {
+                    newDmg = 0;
+                }
+                else
+                {
+                    newDmg = _dmg * 0.1f;
+                }
+            }
+
+            otherObj.Damage(newDmg, Elem.Fire);
+        }
+    }
+}
+```
